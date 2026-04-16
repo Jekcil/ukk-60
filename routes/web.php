@@ -24,10 +24,10 @@ Route::middleware(['auth'])->group(function () {
         Route::get('/dashboard', function () {
             return view('admin.dashboard');
         })->name('admin.dashboard');
-        
+
         Route::resource('books', BookController::class);
         Route::resource('users', UserController::class)->except(['edit', 'update', 'show']);
-        
+
         Route::get('/transactions', [TransactionController::class, 'adminIndex'])->name('admin.transactions.index');
         Route::post('/transactions/{transaction}/return', [TransactionController::class, 'returnBook'])->name('admin.transactions.return');
     });

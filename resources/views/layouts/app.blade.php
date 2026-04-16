@@ -13,6 +13,162 @@
             <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
             <link href="{{ asset('vendor/fontawesome/css/all.min.css') }}" rel="stylesheet">
             <style>
+
+                        .auth-container {
+                        min-height: calc(100vh - 120px);
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+
+                        }
+
+                        .auth-box {
+                            width: 100%;
+                            max-width: 460px;
+                            background: #fff;
+                            border-radius: 20px;
+                            padding: 36px;
+                            box-shadow: 0 20px 50px rgba(0,0,0,0.08);
+                            animation: fadeIn 0.4s ease;
+                        }
+
+                        @keyframes fadeIn {
+                            from { opacity: 0; transform: translateY(15px); }
+                            to { opacity: 1; transform: translateY(0); }
+                        }
+
+                        /* HEADER */
+                        .auth-header {
+                            text-align: center;
+                            margin-bottom: 28px;
+                        }
+
+                        .auth-icon {
+                            width: 60px;
+                            height: 60px;
+                            background: #eef2ff;
+                            color: #4f46e5;
+                            border-radius: 16px;
+                            display: flex;
+                            align-items: center;
+                            justify-content: center;
+                            margin: 0 auto 16px;
+                            font-size: 22px;
+                        }
+
+                        .auth-header h2 {
+                            font-weight: 700;
+                            margin-bottom: 6px;
+                        }
+
+                        .auth-header p {
+                            font-size: 14px;
+                            color: #777;
+                        }
+
+                        /* FORM */
+                        .form-group {
+                            margin-bottom: 18px;
+                        }
+
+                        .form-group label {
+                            font-size: 13px;
+                            font-weight: 600;
+                            margin-bottom: 6px;
+                            display: block;
+                        }
+
+                        .input-group {
+                            position: relative;
+                        }
+
+                        .input-group i {
+                            position: absolute;
+                            left: 14px;
+                            top: 50%;
+                            transform: translateY(-50%);
+                            color: #aaa;
+                        }
+
+                        .input-group input {
+                            width: 100%;
+                            padding: 12px 14px 12px 40px;
+                            border-radius: 10px;
+                            border: 1px solid #ddd;
+                            transition: 0.2s;
+                        }
+
+                        input {
+                            width: 100%;
+                            padding: 12px;
+                            border-radius: 10px;
+                            border: 1px solid #ddd;
+                            transition: 0.2s;
+                        }
+
+                        input:focus {
+                            border-color: #4f46e5;
+                            outline: none;
+                            box-shadow: 0 0 0 3px rgba(79,70,229,0.15);
+                        }
+
+                        /* GRID */
+                        .row-2 {
+                            display: flex;
+                            gap: 10px;
+                        }
+
+                        /* BUTTON */
+                        .btn-submit {
+                            width: 100%;
+                            padding: 13px;
+                            border: none;
+                            border-radius: 12px;
+                            background: linear-gradient(135deg, #4f46e5, #6366f1);
+                            color: white;
+                            font-weight: 600;
+                            margin-top: 10px;
+                            display: flex;
+                            justify-content: center;
+                            gap: 8px;
+                            cursor: pointer;
+                            transition: 0.2s;
+                        }
+
+                        .btn-submit:hover {
+                            transform: translateY(-1px);
+                            box-shadow: 0 10px 20px rgba(79,70,229,0.25);
+                        }
+
+                        /* FOOTER */
+                        .auth-footer {
+                            margin-top: 22px;
+                            text-align: center;
+                            font-size: 13px;
+                        }
+
+                        .auth-footer a {
+                            color: #4f46e5;
+                            font-weight: 600;
+                            text-decoration: none;
+                        }
+
+                        /* ALERT */
+                        .alert-box {
+                            background: #fee2e2;
+                            padding: 12px;
+                            border-radius: 10px;
+                            margin-bottom: 18px;
+                        }
+
+                        .alert-item {
+                            display: flex;
+                            gap: 8px;
+                            font-size: 13px;
+                            color: #b91c1c;
+                        }
+
+
                         :root {
                                     /* Tema Biru Modern */
                                     --primary: #0062ff;
@@ -331,7 +487,7 @@
             @auth
                         <div class="sidebar" id="sidebar">
                                     <a class="sidebar-brand" href="#">
-                                                {{-- Ganti ke icon jika logo belum ada --}}
+                                                {{--  --}}
                                                 <div
                                                             style="width:38px; height:38px; background:var(--primary); border-radius:10px; display:flex; align-items:center; justify-content:center; color:white; font-size:20px;">
                                                             <i class="fa-solid fa-book-bookmark"></i>

@@ -24,7 +24,7 @@
                 <div class="form-group">
                     <label class="form-label-custom">Alamat Email</label>
                     <div style="position:relative;">
-                        <input type="email" name="email" class="form-control-custom" placeholder="email@sekolah.com" value="{{ old('email') }}" required autofocus style="padding-left:44px; width:100%;">
+                        <input type="email" name="email" class="form-control-custom" placeholder="Email@sekolah.com" value="{{ old('email') }}" required autofocus style="padding-left:44px; width:100%;">
                         <i class="fa-regular fa-envelope" style="position:absolute; left:16px; top:50%; transform:translateY(-50%); color:var(--text-muted); font-size:14px;"></i>
                     </div>
                 </div>

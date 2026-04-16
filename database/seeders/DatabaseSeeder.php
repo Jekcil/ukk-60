@@ -18,16 +18,16 @@ class DatabaseSeeder extends Seeder
     {
         // 1. Pembuatan Akun Admin
         User::create([
-            'name' => 'Admin Perpustakaan',
+            'name' => 'Admin Perpustakkan',
             'email' => 'admin@sekolah.com',
             'password' => Hash::make('password'),
-            'role' => 'admin',
+            'role' =>  'admin',
         ]);
 
         // 2. Pembuatan Akun Siswa (User)
         User::create([
-            'name' => 'Siswa Teladan',
-            'email' => 'siswa@sekolah.com',
+            'name' => 'Siswa/siswi',
+            'email' => 'siswa@gmail.com',
             'password' => Hash::make('password'),
             'role' => 'user',
         ]);
@@ -48,7 +48,7 @@ class DatabaseSeeder extends Seeder
             'year' => 2023,
             'stock' => 3,
         ]);
-        
+
         Book::create([
             'title' => 'Kumpulan Soal Studi Kasus PHP Native',
             'author' => 'Abdul Kadir',

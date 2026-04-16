@@ -27,7 +27,7 @@
 
                     <div class="form-group" style="grid-column: span 2;">
                         <label class="form-label-custom">Judul Lengkap</label>
-                        <input type="text" name="title" class="form-control-custom" placeholder="Contoh: Laskar Pelangi" value="{{ old('title') }}" required>
+                        <input type="text" name="title" class="form-control-custom" placeholder="" value="{{ old('title') }}" required>
                     </div>
 
                     <div class="form-group">
