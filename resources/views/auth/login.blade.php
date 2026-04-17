@@ -2,14 +2,14 @@
 
 @section('content')
 <div style="display:flex; align-items:center; justify-content:center; min-height: calc(100vh - 130px);">
-    <div style="width:100%; max-width:420px;">
+    <div style="width:100%; max-width:465px;">
         <div style="background:var(--white); border:1px solid var(--border); border-radius:24px; padding:40px; box-shadow:0 10px 25px -5px rgba(0,0,0,0.05);">
 
-            <div style="text-align:center; margin-bottom:32px;">
+            <div style="text-align:center; margin-bottom:80px;">
                 <div style="width:64px; height:64px; background:var(--primary-faint); border-radius:18px; display:flex; align-items:center; justify-content:center; margin:0 auto 20px; color:var(--primary);">
                     <i class="fa-solid fa-right-to-bracket" style="font-size:28px;"></i>
                 </div>
-                <h2 style="font-size:24px; font-weight:800; color:var(--text-main); margin:0 0 8px; letter-spacing:-0.5px;">Selamat Datang</h2>
+                <h2 style="font-size:33px; font-weight:800; color:var(--text-main); margin:0 0 8px; letter-spacing:-0.5px;">Selamat Datang</h2>
                 <p style="color:var(--text-muted); font-size:14px; margin:0;">Masuk untuk mengakses perpustakaan digital</p>
             </div>
 

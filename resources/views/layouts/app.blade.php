@@ -493,8 +493,7 @@
                                                             <i class="fa-solid fa-book-bookmark"></i>
                                                 </div>
                                                 <div class="brand-text">
-                                                            <div class="name">STORYBOOK</div>
-                                                            <div class="sub">Digital Library</div>
+                                                            <div class="name">StoryBooks</div>
                                                 </div>
                                     </a>
 

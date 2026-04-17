@@ -45,7 +45,7 @@
             <span style="color: #0062ff;">Dalam Genggaman Anda</span>
         </h1>
         <p style="color:#5e718d; font-size:18px; max-width:600px; margin:0 auto 35px; line-height:1.8;">
-            Tingkatkan literasi sekolah dengan sistem manajemen perpustakaan pintar. Cari, pinjam, dan pelajari buku favorit Anda dengan lebih mudah.
+            Tingkatkan literasi sekolah dengan sistem manajemen perpustakaan digital. Cari buku favorit Anda dan pinjaman dengan lebih mudah.
         </p>
         <div style="display:flex; justify-content:center; gap:15px; flex-wrap:wrap;">
             <a href="{{ route('register') }}" class="btn-main" style="padding: 14px 32px; font-size:16px; border-radius:12px; text-decoration:none; font-weight:600;">
